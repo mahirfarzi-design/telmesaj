@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Zip ac
-        run: rm -rf app/src && unzip -o telmesaj-v4.zip
+        run: rm -rf app/src && unzip -o telmesaj-v5.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
